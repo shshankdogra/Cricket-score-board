@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Cricket Scoreboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scoreboard">
+      <h1>Live Cricket Scoreboard</h1>
+      <div class="player-info">
+        <p>
+          Batsman:
+          <input type="text" id="batsman" placeholder="Enter Batsman Name" />
+        </p>
+        <p>
+          Bowler:
+          <input type="text" id="bowler" placeholder="Enter Bowler Name" />
+        </p>
+      </div>
+      <div class="score">
+        <p>Score: <span id="runs">0</span>/<span id="wickets">0</span></p>
+        <p>Overs: <span id="overs">0.0</span></p>
+        <p>Current Run Rate: <span id="runrate">0.00</span></p>
+      </div>
+      <div class="buttons">
+        <button class="add" onclick="updateScore(1)">+1 Run</button>
+        <button class="add" onclick="updateScore(2)">+2 Runs</button>
+        <button class="add" onclick="updateScore(3)">+3 Runs</button>
+        <button class="add" onclick="updateScore(4)">+4 Runs</button>
+        <button class="add" onclick="updateScore(6)">+6 Runs</button>
+        <button class="add" onclick="addWicket()">Wicket</button>
+        <button class="add" onclick="addBall()">Ball</button>
+        <button class="reset" onclick="resetScore()">Reset</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

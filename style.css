@@ -1,0 +1,59 @@
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background: url("cricket.jpg") no-repeat center center/cover;
+  color: white;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.scoreboard {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  display: inline-block;
+  color: black;
+  width: 350px;
+}
+.player-info {
+  margin-bottom: 15px;
+}
+.player-info input {
+  padding: 5px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+h1 {
+  color: #2e7d32;
+  font-size: 28px;
+}
+.score {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+.buttons button {
+  padding: 12px 15px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+}
+.buttons button:hover {
+  transform: scale(1.1);
+}
+.add {
+  background: #4caf50;
+  color: white;
+}
+.reset {
+  background: #d32f2f;
+  color: white;
+}
